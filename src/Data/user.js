@@ -98,6 +98,16 @@ const users = [
         City: "Sialkot",
         Status: "Active",
         CreatedAt: "2026/10/25",
+    },
+     {
+        ID: 10,
+        Name: "Mahnoor",
+        Email: "mahnoor.ali@gmail.com",
+        Phone: "0315 9988776",
+        Gender: "Female",
+        City: "Sialkot",
+        Status: "Active",
+        CreatedAt: "2026/10/25",
     }
 ]
 
